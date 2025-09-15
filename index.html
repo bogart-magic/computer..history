@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milestones in Computer History</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: #0d0d0d;
+      color: #f5f5f5;
+    }
+    header {
+      background: linear-gradient(135deg, #1a1a1a, #333);
+      color: #00ffe7;
+      text-align: center;
+      padding: 60px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+      letter-spacing: 3px;
+    }
+    .milestone {
+      max-width: 900px;
+      margin: 60px auto;
+      background: #1c1c1c;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 255, 231, 0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    .milestone.visible {
+      opacity: 1;
+      transform: translateY(0);
+      transition: all 0.8s ease;
+    }
+    .milestone img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    .milestone h3 {
+      margin-top: 0;
+      color: #00ffe7;
+      font-size: 1.8em;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      color: #666;
+      margin-top: 40px;
+    }
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Milestones in Computer History</h1>
+  <p>From the first machines to the AI era</p>
+</header>
+
+<div class="milestone">
+  <img src="images/001.jpg" alt="ENIAC - 1945">
+  <h3>ENIAC – 1945</h3>
+  <p><b>Description:</b> The first electronic general-purpose computer, replacing mechanical calculators.</p>
+  <p><b>Impact:</b> ENIAC demonstrated that complex calculations could be automated at unprecedented speed, laying the foundation for modern computing performance.</p>
+</div>
+
+<div class="milestone">
+  <img src="images/002.jpg" alt="Transistor - 1947">
+  <h3>Transistor – 1947</h3>
+  <p><b>Description:</b> Replaced bulky vacuum tubes, enabling smaller, faster, and more reliable machines.</p>
+  <p><b>Impact:</b> The transistor drastically reduced size and power consumption while increasing reliability, making computers accessible to more industries.</p>
+</div>
+
+<div class="milestone">
+  <img src="images/003.jpg" alt="Integrated Circuit - 1958">
+  <h3>Integrated Circuit – 1958</h3>
+  <p><b>Description:</b> Multiple transistors combined into a single chip, replacing circuits built from separate components.</p>
+  <p><b>Impact:</b> Integrated circuits boosted performance, reduced cost, and allowed computers to shrink, fueling innovation in consumer electronics.</p>
+</div>
+
+<div class="milestone">
+  <img src="images/004.jpg" alt="Microprocessor - 1971">
+  <h3>Microprocessor – 1971</h3>
+  <p><b>Description:</b> Intel 4004 was the first microprocessor, replacing multiple-chip designs with a CPU on one chip.</p>
+  <p><b>Impact:</b> This innovation powered personal computers, making computing affordable and leading to the PC revolution.</p>
+</div>
+
+<div class="milestone">
+  <img src="images/005.jpg" alt="World Wide Web - 1991">
+  <h3>World Wide Web – 1991</h3>
+  <p><b>Description:</b> Tim Berners-Lee’s creation of the web made information sharing universal, replacing isolated networks.</p>
+  <p><b>Impact:</b> The web transformed computing from standalone tasks to a connected global network, fueling globalization and the information age.</p>
+</div>
+
+<div class="milestone">
+  <img src="images/006.jpg" alt="Smartphones - 2007">
+  <h3>Smartphones – 2007</h3>
+  <p><b>Description:</b> The iPhone introduced the modern smartphone, merging computing with mobility.</p>
+  <p><b>Impact:</b> Smartphones put powerful computers into billions of pockets, changing how people work, communicate, and consume media.</p>
+</div>
+
+<div class="milestone">
+  <img src="images/007.jpg" alt="AI Revolution - 2010s">
+  <h3>AI Revolution – 2010s</h3>
+  <p><b>Description:</b> Advances in machine learning and AI reshaped industries, replacing manual data processing.</p>
+  <p><b>Impact:</b> AI dramatically increased efficiency, enabling automation, self-driving systems, and breakthroughs in healthcare, finance, and robotics.</p>
+</div>
+
+<footer>
+  <p>© 2025 Computer History Showcase</p>
+</footer>
+
+<script>
+  // Scroll animation
+  const milestones = document.querySelectorAll('.milestone');
+  window.addEventListener('scroll', () => {
+    milestones.forEach(milestone => {
+      const rect = milestone.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) {
+        milestone.classList.add('visible');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
